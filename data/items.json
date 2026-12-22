@@ -210,6 +210,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-ri7qcttq3q0",
+      "title": "Urban Spidey — точний 3D-друк без зміщення шарів",
+      "category": "3D model",
+      "summary": "Демонстрація точного друку моделі Urban Spidey на 3D-принтері Dowell без зміщення шарів.",
+      "tags": ["3D model", "3D-друк", "принтер", "Urban Spidey", "Dowell"],
+      "source_type": "youtube",
+      "video_id": "RI7qcTTQ3q0",
+      "source_url": "https://youtube.com/shorts/RI7qcTTQ3q0?si=UfttH2zl9HaPoWTQ",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
