@@ -1,6 +1,6 @@
 {
   "project": {"name": "Cikave", "language": "uk", "version": 1},
-  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Ігри / графіка", "OSINT / безпека", "Інше"],
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
       "id": "youtube-rbdu0xlqmi8",
@@ -89,6 +89,33 @@
       "source_type": "youtube",
       "video_id": "Cdscr6HHoPE",
       "source_url": "https://youtube.com/shorts/Cdscr6HHoPE?si=rQWWox3qZH_5KJ_4",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "youtube-njggeiwquvq",
+      "title": "Diden Spider — робот, який протискається крізь вузькі отвори",
+      "category": "Робототехніка",
+      "summary": "Робот Diden Spider демонструє здатність стискатися й проходити крізь дуже маленькі отвори.",
+      "tags": ["робот", "робототехніка", "інженерія", "Diden Spider"],
+      "source_type": "youtube",
+      "video_id": "nJggEIWqUvQ",
+      "source_url": "https://youtube.com/shorts/nJggEIWqUvQ?si=Fyc8JmyqnacWNbII",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "youtube-drifyrsux0o",
+      "title": "Arduino-сканер на ESP-CAM",
+      "category": "Технології",
+      "summary": "DIY-проєкт сканера на Arduino та ESP-CAM із невеликим дисплеєм і камерою.",
+      "tags": ["Arduino", "ESP-CAM", "DIY", "електроніка"],
+      "source_type": "youtube",
+      "video_id": "DriFYRsUx0o",
+      "source_url": "https://youtube.com/shorts/DriFYRsUx0o?si=8XKh6odn-MLyn9O2",
+      "thumbnail_url": "thumbnails/arduino-scanner-6s.jpg",
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
