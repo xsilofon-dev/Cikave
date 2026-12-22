@@ -1,0 +1,35 @@
+{
+  "project": {
+    "name": "Cikave",
+    "language": "uk",
+    "version": 1,
+    "description": "Особиста база цікавого контенту з файлами на Google Drive і веб-вітриною на GitHub Pages"
+  },
+  "categories": [
+    "Навчання",
+    "Технології",
+    "Наука",
+    "Програми",
+    "Цікаве",
+    "AI / відеогенерація",
+    "Ігри / графіка",
+    "OSINT / безпека",
+    "Інше"
+  ],
+  "items": [
+    {
+      "id": "sample-001",
+      "title": "Приклад запису",
+      "category": "Цікаве",
+      "summary": "Короткий опис того, що в ролику або файлі.",
+      "tags": ["demo", "sample"],
+      "source_type": "video",
+      "source_url": "",
+      "drive_file_url": "",
+      "thumbnail_url": "",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "draft"
+    }
+  ]
+}
