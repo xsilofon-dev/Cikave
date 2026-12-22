@@ -509,6 +509,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-wia7lzp91q4",
+      "title": "Український робот «Грач»",
+      "category": "Технології",
+      "summary": "Український наземний роботизований комплекс для перевезення вантажу; у відео заявлена вантажопідйомність до 350 кг.",
+      "tags": ["лазер", "робот", "Україна", "наземний робот", "технології"],
+      "source_type": "youtube",
+      "video_id": "wia7Lzp91Q4",
+      "source_url": "https://youtube.com/shorts/wia7Lzp91Q4?si=ucZkJRWIczKFDwkd",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
