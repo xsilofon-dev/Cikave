@@ -561,6 +561,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-9kfaqtyyeju",
+      "title": "Круглий дисплей, що показує роботу CPU",
+      "category": "Цікаве",
+      "summary": "Ідея компактного круглого дисплея для наочної демонстрації того, як працює процесор.",
+      "tags": ["ідея", "CPU", "дисплей", "електроніка", "візуалізація"],
+      "source_type": "youtube",
+      "video_id": "9KfaQtYyejU",
+      "source_url": "https://youtube.com/shorts/9KfaQtYyejU?si=jix_4cz9NrUcA-FN",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
