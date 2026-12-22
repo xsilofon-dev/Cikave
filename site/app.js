@@ -36,15 +36,36 @@ function render(items, selectedCategory = '', search = '') {
   for (const item of filtered) {
     const card = document.createElement('article');
     card.className = 'card';
+    card.tabIndex = 0;
     card.innerHTML = `
       <div class="meta">${item.category} · ${item.created_at} · ${item.source_type}</div>
       <h3>${item.title}</h3>
       <p>${item.summary}</p>
-      <div><a href="${item.drive_file_url || item.source_url || '#'}" target="_blank">Відкрити</a></div>
+      <div class="card-action">▶ Відкрити відео</div>
       <div class="tags">${(item.tags || []).map(tag => `<span class="tag">${tag}</span>`).join('')}</div>
     `;
+    const open = () => openVideo(item);
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') open(); });
     grid.appendChild(card);
   }
+}
+
+function openVideo(item) {
+  const modal = document.getElementById('video-modal');
+  const player = document.getElementById('youtube-player');
+  const meta = document.getElementById('modal-meta');
+  player.src = `https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0`;
+  meta.innerHTML = `<div class="meta">${item.category} · ${(item.tags || []).join(' · ')}</div><h2>${item.title}</h2><p>${item.summary}</p>`;
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+}
+
+function closeVideo() {
+  const modal = document.getElementById('video-modal');
+  document.getElementById('youtube-player').src = '';
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
 }
 
 function initAsciiBackground() {
@@ -145,4 +166,7 @@ function typeTerminal() {
     search = e.target.value;
     render(data.items || [], selectedCategory, search);
   });
+
+  document.querySelectorAll('[data-close-modal]').forEach((el) => el.addEventListener('click', closeVideo));
+  document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeVideo(); });
 })();

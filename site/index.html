@@ -59,6 +59,15 @@
     <section id="grid" class="grid"></section>
   </main>
 
+  <div id="video-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" type="button" data-close-modal>×</button>
+      <div class="player-wrap"><iframe id="youtube-player" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div id="modal-meta" class="modal-meta"></div>
+    </section>
+  </div>
+
   <script src="app.js"></script>
 </body>
 </html>

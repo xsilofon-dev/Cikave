@@ -1,35 +1,32 @@
 {
-  "project": {
-    "name": "Cikave",
-    "language": "uk",
-    "version": 1,
-    "description": "Особиста база цікавого контенту з файлами на Google Drive і веб-вітриною на GitHub Pages"
-  },
-  "categories": [
-    "Навчання",
-    "Технології",
-    "Наука",
-    "Програми",
-    "Цікаве",
-    "AI / відеогенерація",
-    "Ігри / графіка",
-    "OSINT / безпека",
-    "Інше"
-  ],
+  "project": {"name": "Cikave", "language": "uk", "version": 1},
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
-      "id": "sample-001",
-      "title": "Приклад запису",
-      "category": "Цікаве",
-      "summary": "Короткий опис того, що в ролику або файлі.",
-      "tags": ["demo", "sample"],
-      "source_type": "video",
-      "source_url": "",
-      "drive_file_url": "",
-      "thumbnail_url": "",
+      "id": "youtube-rbdu0xlqmi8",
+      "title": "AI-генерація — тест 01",
+      "category": "AI / відеогенерація",
+      "summary": "Тестовий матеріал про генерацію відео за допомогою штучного інтелекту.",
+      "tags": ["AI", "відеогенерація", "тест"],
+      "source_type": "youtube",
+      "video_id": "RbdU0xlqmi8",
+      "source_url": "https://youtube.com/shorts/RbdU0xlqmi8?si=JrPwvY2V7QtzpruH",
       "created_at": "2026-12-22",
       "language": "uk",
-      "status": "draft"
+      "status": "ready"
+    },
+    {
+      "id": "youtube-eiy8dq3bsni",
+      "title": "AI-генерація — тест 02",
+      "category": "AI / відеогенерація",
+      "summary": "Другий тестовий матеріал для перевірки вбудованого YouTube-плеєра в Cikave.",
+      "tags": ["AI", "відеогенерація", "тест"],
+      "source_type": "youtube",
+      "video_id": "EIy8dQ3bSnI",
+      "source_url": "https://youtube.com/shorts/EIy8dQ3bSnI?si=94NyKS-9ubq20xAL",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
