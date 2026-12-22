@@ -1,5 +1,5 @@
 async function loadData() {
-  const res = await fetch('./data/items.json?v=catalog32');
+  const res = await fetch('./data/items.json?v=catalog33');
   return res.json();
 }
 
