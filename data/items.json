@@ -223,6 +223,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-fnscvpzmgA",
+      "title": "Друк моделей із holo desk",
+      "category": "3D model",
+      "summary": "Демонстрація створення та друку 3D-моделей із використанням holographic desk.",
+      "tags": ["3D model", "3D-друк", "holo desk", "моделювання"],
+      "source_type": "youtube",
+      "video_id": "fNsCvpZM-gA",
+      "source_url": "https://youtube.com/shorts/fNsCvpZM-gA?si=0suHpFRi2XGdkWDK",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
