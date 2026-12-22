@@ -38,15 +38,20 @@ function render(items, selectedCategory = '', search = '') {
     card.className = 'card';
     card.tabIndex = 0;
     card.innerHTML = `
-      <div class="meta">${item.category} · ${item.created_at} · ${item.source_type}</div>
+      <div class="preview-wrap"><img class="preview" src="https://img.youtube.com/vi/${encodeURIComponent(item.video_id)}/hqdefault.jpg" alt="Прев’ю: ${item.title}" loading="lazy"><div class="preview-play">▶</div></div>
       <h3>${item.title}</h3>
       <p>${item.summary}</p>
-      <div class="card-action">▶ Відкрити відео</div>
-      <div class="view-count">Переглядів у тебе: ${getViewCount(item.id)}</div>
+      <div class="card-stats"><span>▶ ${getViewCount(item.id)}</span><button class="like-button" type="button">♡ ${getLikeCount(item.id)}</button></div>
       <div class="tags">${(item.tags || []).map(tag => `<span class="tag">${tag}</span>`).join('')}</div>
     `;
     const open = () => openVideo(item);
-    card.addEventListener('click', open);
+    card.querySelector('.preview-wrap').addEventListener('click', open);
+    card.querySelector('h3').addEventListener('click', open);
+    card.querySelector('.like-button').addEventListener('click', (event) => {
+      event.stopPropagation();
+      const liked = toggleLike(item.id);
+      event.currentTarget.textContent = `♥ ${liked}`;
+    });
     card.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') open(); });
     grid.appendChild(card);
   }
@@ -60,6 +65,16 @@ function incrementView(id) {
   const next = getViewCount(id) + 1;
   localStorage.setItem(`cikave-views-${id}`, String(next));
   return next;
+}
+
+function getLikeCount(id) {
+  return Number(localStorage.getItem(`cikave-likes-${id}`) || 0);
+}
+
+function toggleLike(id) {
+  const liked = getLikeCount(id) ? 0 : 1;
+  localStorage.setItem(`cikave-likes-${id}`, String(liked));
+  return liked;
 }
 
 function openVideo(item) {
