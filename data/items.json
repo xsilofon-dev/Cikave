@@ -16,7 +16,7 @@
       "status": "ready"
     },
     {
-      "id": "youtube-eiy8dq3bsni",
+      "id": "youtube-eiy8d3bsni",
       "title": "AI-генерація — тест 02",
       "category": "AI / відеогенерація",
       "summary": "Другий тестовий матеріал для перевірки вбудованого YouTube-плеєра в Cikave.",
@@ -24,6 +24,19 @@
       "source_type": "youtube",
       "video_id": "EIy8dQ3bSnI",
       "source_url": "https://youtube.com/shorts/EIy8dQ3bSnI?si=94NyKS-9ubq20xAL",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "ai-school-drama-001",
+      "title": "Шкільна драма — AI-анімація",
+      "category": "AI / відеогенерація",
+      "summary": "Коротка аніме-сцена в шкільному класі: напружена сутичка між персонажами з кінематографічною постановкою.",
+      "tags": ["AI", "аніме", "відеогенерація", "бойова сцена"],
+      "source_type": "drive_video",
+      "drive_file_id": "1WAYGcElgnUF0YLPw0jDNrdmPiEQipsOO",
+      "thumbnail_url": "thumbnails/ai-school-drama.jpg",
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"

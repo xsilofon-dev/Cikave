@@ -38,7 +38,7 @@ function render(items, selectedCategory = '', search = '') {
     card.className = 'card';
     card.tabIndex = 0;
     card.innerHTML = `
-      <div class="preview-wrap"><img class="preview" src="https://img.youtube.com/vi/${encodeURIComponent(item.video_id)}/hqdefault.jpg" alt="Прев’ю: ${item.title}" loading="lazy"><div class="preview-play">▶</div></div>
+      <div class="preview-wrap"><img class="preview" src="${item.thumbnail_url || `https://img.youtube.com/vi/${encodeURIComponent(item.video_id)}/hqdefault.jpg`}" alt="Прев’ю: ${item.title}" loading="lazy"><div class="preview-play">▶</div></div>
       <h3>${item.title}</h3>
       <p>${item.summary}</p>
       <div class="card-stats"><span>▶ ${getViewCount(item.id)}</span><button class="like-button" type="button">♡ ${getLikeCount(item.id)}</button></div>
@@ -82,7 +82,9 @@ function openVideo(item) {
   const modal = document.getElementById('video-modal');
   const player = document.getElementById('youtube-player');
   const meta = document.getElementById('modal-meta');
-  player.src = `https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0`;
+  player.src = item.source_type === 'youtube'
+    ? `https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0`
+    : `https://drive.google.com/file/d/${encodeURIComponent(item.drive_file_id)}/preview`;
   meta.innerHTML = `<div class="meta">${item.category} · ${(item.tags || []).join(' · ')}</div><h2>${item.title}</h2><p>${item.summary}</p><div class="view-count">Переглядів у тебе: ${count}</div>`;
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
