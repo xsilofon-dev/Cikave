@@ -214,7 +214,7 @@ a { color: var(--accent); text-decoration: none; }
 .view-count { color: var(--muted); font-size: 13px; margin: 7px 0; }
 .card-stats { display: flex; gap: 14px; align-items: center; color: var(--muted); font-size: 13px; margin: 10px 0; }
 .like-button { border: 0; background: transparent; color: #ff9fca; cursor: pointer; font: inherit; padding: 0; }
-.preview-wrap { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 14px; background: #080a14; margin-bottom: 14px; cursor: pointer; }
+.preview-wrap { position: relative; aspect-ratio: 16 / 9; max-height: 150px; overflow: hidden; border-radius: 14px; background: #080a14; margin-bottom: 14px; cursor: pointer; }
 .preview { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease, filter .25s ease; }
 .preview-wrap:hover .preview { transform: scale(1.04); filter: brightness(.7); }
 .preview-play { position: absolute; inset: 0; display: grid; place-items: center; color: white; font-size: 34px; text-shadow: 0 0 18px #000; pointer-events: none; }
@@ -239,6 +239,11 @@ a { color: var(--accent); text-decoration: none; }
   .info-grid {
     grid-template-columns: 1fr;
   }
+
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .card { min-width: 0; }
+  .preview-wrap { max-height: 120px; }
+  .modal-dialog { width: 96vw; padding: 10px; }
 
   .hero {
     min-height: auto;
