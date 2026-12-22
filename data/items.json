@@ -79,6 +79,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-cdscr6hhope",
+      "title": "Kling 4.5 Preview — AI-анімація",
+      "category": "AI / відеогенерація",
+      "summary": "Демонстрація Kling 4.5 з ефектною AI-анімацією та кінематографічною якістю руху.",
+      "tags": ["Kling 4.5", "AI", "анімація", "відеогенерація"],
+      "source_type": "youtube",
+      "video_id": "Cdscr6HHoPE",
+      "source_url": "https://youtube.com/shorts/Cdscr6HHoPE?si=rQWWox3qZH_5KJ_4",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
