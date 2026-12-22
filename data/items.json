@@ -535,6 +535,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-mpjquhraqg",
+      "title": "Позначення акумуляторів 18650: NCR, INR, ICR, IMR",
+      "category": "Навчання",
+      "summary": "Коротке пояснення, чим відрізняються типи 18650 з позначеннями NCR, INR, ICR та IMR.",
+      "tags": ["18650", "акумулятори", "NCR", "INR", "ICR", "IMR", "навчання"],
+      "source_type": "youtube",
+      "video_id": "mPJqU_hrAQg",
+      "source_url": "https://youtube.com/shorts/mPJqU_hrAQg?si=ROB1rXNoARjuCZca",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
