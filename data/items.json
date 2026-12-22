@@ -1,6 +1,6 @@
 {
   "project": {"name": "Cikave", "language": "uk", "version": 1},
-  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "Ігри / графіка", "OSINT / безпека", "Інше"],
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
       "id": "youtube-rbdu0xlqmi8",
@@ -44,7 +44,7 @@
     {
       "id": "youtube-ku6hn0sgsd4",
       "title": "Blurry — 3D-моделі за секунди з Meshy AI",
-      "category": "AI / відеогенерація",
+      "category": "3D model",
       "summary": "Коротка демонстрація Meshy AI — сервісу для швидкого створення 3D-моделей.",
       "tags": ["AI", "Meshy AI", "3D", "генерація моделей"],
       "source_type": "youtube",
