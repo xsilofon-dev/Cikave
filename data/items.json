@@ -1,6 +1,6 @@
 {
   "project": {"name": "Cikave", "language": "uk", "version": 1},
-  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Ігри / графіка", "OSINT / безпека", "Інше"],
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
       "id": "youtube-rbdu0xlqmi8",
@@ -129,6 +129,19 @@
       "source_type": "youtube",
       "video_id": "Cv423Yv5DEI",
       "source_url": "https://youtube.com/shorts/Cv423Yv5DEI?si=8-qzhaCFaSW_QmbA",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "nastriy-bird-001",
+      "title": "Хто рано встає, той живе далеко від роботи",
+      "category": "Nastriy",
+      "summary": "Настрій дня: ранковий птах і трохи самоіронії перед робочим днем.",
+      "tags": ["настрій", "гумор", "ранок", "картинка"],
+      "source_type": "image",
+      "thumbnail_url": "images/nastriy-bird.jpg",
+      "image_url": "images/nastriy-bird.jpg",
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
