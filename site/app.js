@@ -85,7 +85,7 @@ function openVideo(item) {
   if (item.source_type === 'youtube') {
     playerContainer.innerHTML = `<iframe id="active-player" title="YouTube video player" src="https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
   } else {
-    playerContainer.innerHTML = `<video id="active-player" controls autoplay playsinline preload="metadata"><source src="https://drive.google.com/uc?export=download&id=${encodeURIComponent(item.drive_file_id)}" type="video/mp4">Твій браузер не підтримує відео.</video>`;
+    playerContainer.innerHTML = `<video id="active-player" controls playsinline preload="metadata"><source src="https://drive.google.com/uc?export=download&id=${encodeURIComponent(item.drive_file_id)}" type="video/mp4">Твій браузер не підтримує відео.</video>`;
   }
   meta.innerHTML = `<div class="meta">${item.category} · ${(item.tags || []).join(' · ')}</div><h2>${item.title}</h2><p>${item.summary}</p><div class="view-count">Переглядів у тебе: ${count}</div>`;
   modal.classList.add('open');
