@@ -80,11 +80,13 @@ function toggleLike(id) {
 function openVideo(item) {
   const count = incrementView(item.id);
   const modal = document.getElementById('video-modal');
-  const player = document.getElementById('youtube-player');
+  const playerContainer = document.getElementById('player-container');
   const meta = document.getElementById('modal-meta');
-  player.src = item.source_type === 'youtube'
-    ? `https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0`
-    : `https://drive.google.com/file/d/${encodeURIComponent(item.drive_file_id)}/preview`;
+  if (item.source_type === 'youtube') {
+    playerContainer.innerHTML = `<iframe id="active-player" title="YouTube video player" src="https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+  } else {
+    playerContainer.innerHTML = `<video id="active-player" controls autoplay playsinline preload="metadata"><source src="https://drive.google.com/uc?export=download&id=${encodeURIComponent(item.drive_file_id)}" type="video/mp4">Твій браузер не підтримує відео.</video>`;
+  }
   meta.innerHTML = `<div class="meta">${item.category} · ${(item.tags || []).join(' · ')}</div><h2>${item.title}</h2><p>${item.summary}</p><div class="view-count">Переглядів у тебе: ${count}</div>`;
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
@@ -92,7 +94,7 @@ function openVideo(item) {
 
 function closeVideo() {
   const modal = document.getElementById('video-modal');
-  document.getElementById('youtube-player').src = '';
+  document.getElementById('player-container').innerHTML = '';
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden', 'true');
 }
