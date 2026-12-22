@@ -1,6 +1,6 @@
 {
   "project": {"name": "Cikave", "language": "uk", "version": 1},
-  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Музичні інструменти", "Ігри / графіка", "OSINT / безпека", "Інше"],
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Музичні інструменти", "Dorama", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
       "id": "youtube-rbdu0xlqmi8",
@@ -610,6 +610,18 @@
       "source_type": "youtube",
       "video_id": "MJcTwad3kVM",
       "source_url": "https://youtube.com/shorts/MJcTwad3kVM?si=X6DcPYvTi80WHc3m",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "dorama-skhidnyi-palats-001",
+      "title": "Східний Палац — 1 сезон",
+      "category": "Dorama",
+      "summary": "Серіал із 8 серій. Перегляд відкривається через оригінальний плеєр UAKino всередині Cikave.",
+      "tags": ["дорама", "Корея", "серіал", "8 серій", "Східний Палац"],
+      "source_type": "external_page",
+      "source_url": "https://uakino.best/seriesss/detective_series/35106-skhidnyi-palac-1-sezon.html",
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
