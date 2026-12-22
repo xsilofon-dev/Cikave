@@ -236,6 +236,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-8bskqmmhxs",
+      "title": "FPV-лазерний дрон під керуванням Cursor",
+      "category": "Робототехніка",
+      "summary": "Демонстрація FPV-лазерного дрона, яким керують через інтерфейс Cursor.",
+      "tags": ["дрон", "FPV", "Cursor", "лазер", "робототехніка"],
+      "source_type": "youtube",
+      "video_id": "8bSKqmmHx-s",
+      "source_url": "https://youtube.com/shorts/8bSKqmmHx-s?si=YDm9c49AFRKr2Uyn",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
