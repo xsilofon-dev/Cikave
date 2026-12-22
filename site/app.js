@@ -3,20 +3,26 @@ async function loadData() {
   return res.json();
 }
 
-function createFilters(categories) {
-  const box = document.getElementById('filters');
-  const all = document.createElement('button');
-  all.textContent = 'Усе';
-  all.className = 'active';
-  all.dataset.category = '';
-  box.appendChild(all);
+function createSections(categories, items) {
+  const box = document.getElementById('section-grid');
+  const symbols = ['✦', '◈', '⌁', '✧', '◉', '◇', '⊹', '☄'];
+  categories.forEach((category, index) => {
+    const count = items.filter(item => item.category === category).length;
+    const card = document.createElement('button');
+    card.className = 'section-card';
+    card.type = 'button';
+    card.dataset.category = category;
+    card.innerHTML = `<span class="section-symbol">${symbols[index % symbols.length]}</span><strong>${category}</strong><small>${count} матеріал${count === 1 ? '' : 'ів'}</small>`;
+    box.appendChild(card);
+  });
+}
 
-  for (const category of categories) {
-    const btn = document.createElement('button');
-    btn.textContent = category;
-    btn.dataset.category = category;
-    box.appendChild(btn);
-  }
+function showCatalog(category) {
+  document.getElementById('sections').hidden = true;
+  document.getElementById('catalog').hidden = false;
+  document.getElementById('catalog-title').textContent = category;
+  document.getElementById('catalog-eyebrow').textContent = category.toUpperCase();
+  document.getElementById('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 function render(items, selectedCategory = '', search = '') {
@@ -182,17 +188,25 @@ function typeTerminal() {
   let selectedCategory = '';
   let search = '';
 
-  createFilters(data.categories || []);
+  createSections(data.categories || [], data.items || []);
   render(data.items || [], selectedCategory, search);
   initAsciiBackground();
   typeTerminal();
 
-  document.getElementById('filters').addEventListener('click', (e) => {
-    if (e.target.tagName !== 'BUTTON') return;
-    selectedCategory = e.target.dataset.category || '';
-    document.querySelectorAll('#filters button').forEach(btn => btn.classList.remove('active'));
-    e.target.classList.add('active');
+  document.getElementById('section-grid').addEventListener('click', (e) => {
+    const card = e.target.closest('.section-card');
+    if (!card) return;
+    selectedCategory = card.dataset.category;
+    search = '';
+    document.getElementById('search').value = '';
+    showCatalog(selectedCategory);
     render(data.items || [], selectedCategory, search);
+  });
+
+  document.getElementById('back-to-sections').addEventListener('click', () => {
+    document.getElementById('catalog').hidden = true;
+    document.getElementById('sections').hidden = false;
+    window.scrollTo({ top: document.getElementById('sections').offsetTop - 20, behavior: 'smooth' });
   });
 
   document.getElementById('search').addEventListener('input', (e) => {

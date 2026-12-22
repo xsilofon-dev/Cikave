@@ -1,6 +1,6 @@
 {
   "project": {"name": "Cikave", "language": "uk", "version": 1},
-  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Ігри / графіка", "OSINT / безпека", "Інше"],
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Музичні інструменти", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
       "id": "youtube-rbdu0xlqmi8",
@@ -493,6 +493,19 @@
       "source_type": "youtube",
       "video_id": "N49XvHbIzic",
       "source_url": "https://youtube.com/shorts/N49XvHbIzic?si=VjWFIoIXHEqJtnkY",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "youtube-fnvda5w9q",
+      "title": "Marxophone — звук 100-річного інструмента",
+      "category": "Музичні інструменти",
+      "summary": "Демонстрація незвичайного старовинного музичного інструмента Marxophone та його характерного звучання.",
+      "tags": ["музичні інструменти", "Marxophone", "старовинні інструменти", "музика"],
+      "source_type": "youtube",
+      "video_id": "FNvdA5W__9Q",
+      "source_url": "https://youtube.com/shorts/FNvdA5W__9Q?si=kjLlTn74-B0Q2dmW",
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"

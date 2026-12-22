@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Cikave — Cosmic ASCII Vault</title>
-  <link rel="stylesheet" href="styles.css?v=mobile2" />
+  <link rel="stylesheet" href="styles.css?v=sections1" />
 </head>
 <body>
   <canvas id="ascii-bg" aria-hidden="true"></canvas>
@@ -31,32 +31,25 @@
   </header>
 
   <main class="wrap">
-    <section id="about" class="info-grid">
-      <article class="info-card">
-        <h2>Космічний каталог</h2>
-        <p>Пошук і навігація по зібраних матеріалах.</p>
-      </article>
-      <article class="info-card">
-        <h2>Категорії</h2>
-        <p>Технології, наука, AI, програми, ігри, графіка та інше.</p>
-      </article>
-      <article class="info-card">
-        <h2>ASCII mood</h2>
-        <p>Космічний ретро-інтерфейс з анімованим зоряним полем і символьним шумом.</p>
-      </article>
+    <section id="sections" class="sections-view">
+      <div class="eyebrow">SECTIONS</div>
+      <h2>Розділи архіву</h2>
+      <p class="section-lead">Обери розділ — усередині будуть тільки його матеріали.</p>
+      <div id="section-grid" class="section-grid"></div>
     </section>
 
-    <section id="catalog" class="catalog-header">
-      <div>
-        <div class="eyebrow">CATALOG</div>
-        <h2>Записи</h2>
+    <section id="catalog" class="catalog-view" hidden>
+      <button id="back-to-sections" class="back-button" type="button">← Усі розділи</button>
+      <div class="catalog-header">
+        <div>
+          <div class="eyebrow" id="catalog-eyebrow">SECTION</div>
+          <h2 id="catalog-title">Записи</h2>
+        </div>
+        <input id="search" type="search" placeholder="Пошук у розділі..." />
       </div>
-      <input id="search" type="search" placeholder="Пошук по назві, опису або тегах..." />
+      <section id="stats" class="stats"></section>
+      <section id="grid" class="grid"></section>
     </section>
-
-    <div id="filters" class="filters"></div>
-    <section id="stats" class="stats"></section>
-    <section id="grid" class="grid"></section>
   </main>
 
   <div id="video-modal" class="modal" aria-hidden="true">
@@ -68,6 +61,6 @@
     </section>
   </div>
 
-  <script src="app.js?v=drive-player2"></script>
+  <script src="app.js?v=sections1"></script>
 </body>
 </html>
