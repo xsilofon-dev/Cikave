@@ -379,6 +379,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-esi7tclz5wm",
+      "title": "Одне SMS — світло увімкнено без Wi‑Fi та застосунку",
+      "category": "Технології",
+      "summary": "DIY-автоматизація: керування світлом через SMS без Wi‑Fi та мобільного застосунку.",
+      "tags": ["Arduino", "SMS", "електроніка", "DIY", "автоматизація", "розумний дім"],
+      "source_type": "youtube",
+      "video_id": "ESi7TcLZ5wM",
+      "source_url": "https://youtube.com/shorts/ESi7TcLZ5wM?si=fHYBtrmD_xC741gh",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
