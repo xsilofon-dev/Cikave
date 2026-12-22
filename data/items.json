@@ -197,6 +197,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-nctzk7ybwcy",
+      "title": "Дрон проти хвилі — FPV всередині хвилі",
+      "category": "Робототехніка",
+      "summary": "Незвичайний FPV-політ дрона просто всередині морської хвилі.",
+      "tags": ["дрон", "FPV", "хвиля", "політ", "екстремальна зйомка"],
+      "source_type": "youtube",
+      "video_id": "nCTZk7ybwCY",
+      "source_url": "https://youtube.com/shorts/nCTZk7ybwCY?si=Fv2JatJsyASPWNIr",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
