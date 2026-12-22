@@ -42,6 +42,7 @@ function render(items, selectedCategory = '', search = '') {
       <h3>${item.title}</h3>
       <p>${item.summary}</p>
       <div class="card-action">▶ Відкрити відео</div>
+      <div class="view-count">Переглядів у тебе: ${getViewCount(item.id)}</div>
       <div class="tags">${(item.tags || []).map(tag => `<span class="tag">${tag}</span>`).join('')}</div>
     `;
     const open = () => openVideo(item);
@@ -51,12 +52,23 @@ function render(items, selectedCategory = '', search = '') {
   }
 }
 
+function getViewCount(id) {
+  return Number(localStorage.getItem(`cikave-views-${id}`) || 0);
+}
+
+function incrementView(id) {
+  const next = getViewCount(id) + 1;
+  localStorage.setItem(`cikave-views-${id}`, String(next));
+  return next;
+}
+
 function openVideo(item) {
+  const count = incrementView(item.id);
   const modal = document.getElementById('video-modal');
   const player = document.getElementById('youtube-player');
   const meta = document.getElementById('modal-meta');
   player.src = `https://www.youtube.com/embed/${encodeURIComponent(item.video_id)}?autoplay=1&rel=0`;
-  meta.innerHTML = `<div class="meta">${item.category} · ${(item.tags || []).join(' · ')}</div><h2>${item.title}</h2><p>${item.summary}</p>`;
+  meta.innerHTML = `<div class="meta">${item.category} · ${(item.tags || []).join(' · ')}</div><h2>${item.title}</h2><p>${item.summary}</p><div class="view-count">Переглядів у тебе: ${count}</div>`;
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');
 }

@@ -211,6 +211,7 @@ input[type="search"] {
 }
 a { color: var(--accent); text-decoration: none; }
 .card-action { color: var(--accent); font-size: 14px; margin: 12px 0; }
+.view-count { color: var(--muted); font-size: 13px; margin: 7px 0; }
 .card { cursor: pointer; transition: transform .2s ease, border-color .2s ease; }
 .card:hover { transform: translateY(-3px); border-color: rgba(126,249,255,.55); }
 
