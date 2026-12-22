@@ -314,6 +314,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-syr_wvwncxe",
+      "title": "JUKAN — Episode 2: TOO FASTA",
+      "category": "AI / відеогенерація",
+      "summary": "Короткий AIanime content у стилі швидкої шонен-аніме сцени з JUKAN.",
+      "tags": ["AIanime content", "AI", "аніме", "JUKAN", "shonen", "anime edit"],
+      "source_type": "youtube",
+      "video_id": "sYR_wVwnCxE",
+      "source_url": "https://youtube.com/shorts/sYR_wVwnCxE?si=o90Xx5_14V5Ajq4P",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
