@@ -769,6 +769,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-fyynof4rfbe",
+      "title": "Як один символ може зламати вхід на сайт",
+      "category": "Навчання",
+      "summary": "Навчальний матеріал про ризики SQL-ін’єкцій і важливість безпечної обробки введених даних.",
+      "tags": ["кібербезпека", "SQL", "DevOps", "безпека", "навчання"],
+      "source_type": "youtube",
+      "video_id": "FyyNof4RfBE",
+      "source_url": "https://youtube.com/shorts/FyyNof4RfBE?si=jzoBu-WuVyn6euw8",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
