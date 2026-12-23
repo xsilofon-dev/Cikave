@@ -625,6 +625,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-8o1xip1nfg",
+      "title": "Сайти, що замінять інженерну лабораторію",
+      "category": "Цікаве",
+      "summary": "Добірка корисних сайтів для інженерних експериментів, розрахунків і тестування ідей онлайн.",
+      "tags": ["цікаві сайти", "інженерія", "лабораторія", "онлайн-інструменти", "ресурси"],
+      "source_type": "youtube",
+      "video_id": "_8o1xIp1nFg",
+      "source_url": "https://youtube.com/shorts/_8o1xIp1nFg?si=3t1yd5nhLAbnj5Ps",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
