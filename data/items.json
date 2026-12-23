@@ -782,6 +782,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-qorhbubytdm",
+      "title": "Linux Mint, Ubuntu і Cinnamon",
+      "category": "Навчання",
+      "summary": "Пояснення зв’язку між Linux Mint та Ubuntu і походження робочого середовища Cinnamon.",
+      "tags": ["Linux", "Linux Mint", "Ubuntu", "Cinnamon", "навчання"],
+      "source_type": "youtube",
+      "video_id": "qorhBuBYtDM",
+      "source_url": "https://youtube.com/shorts/qorhBuBYtDM?si=49v6bgBEf8ZnaEBB",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
