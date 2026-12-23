@@ -756,6 +756,19 @@
       "source_type": "image",
       "image_url": "images/github/public-apis.png",
       "status": "ready"
+    },
+    {
+      "id": "youtube-zggzwv9cq3o",
+      "title": "Трюк на GitHub за 3 символи",
+      "category": "GitHub",
+      "summary": "Короткий корисний трюк для GitHub; потім окремо продемонструю його на нашому репозиторії Cikave.",
+      "tags": ["GitHub", "лайфхак", "корисні інструменти", "демонстрація"],
+      "source_type": "youtube",
+      "video_id": "ZGgzWv9CQ3o",
+      "source_url": "https://youtube.com/shorts/ZGgzWv9CQ3o?si=RQuq_983I7h98bEu",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
