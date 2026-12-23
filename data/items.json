@@ -1,6 +1,6 @@
 {
   "project": {"name": "Cikave", "language": "uk", "version": 1},
-  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Музичні інструменти", "Dorama", "Ігри / графіка", "OSINT / безпека", "Інше"],
+  "categories": ["Навчання", "Технології", "Наука", "Програми", "Цікаве", "AI / відеогенерація", "3D model", "Робототехніка", "Nastriy", "Музичні інструменти", "Dorama", "GitHub", "Ігри / графіка", "OSINT / безпека", "Інше"],
   "items": [
     {
       "id": "youtube-rbdu0xlqmi8",
@@ -702,6 +702,46 @@
       "source_url": "https://youtube.com/shorts/MxEV_HZggFk?si=j7blKc7rqmBjgM3h",
       "created_at": "2026-12-22",
       "language": "uk",
+      "status": "ready"
+    },
+    {
+      "id": "github-asd-ste100",
+      "title": "ASD-STE100",
+      "category": "GitHub",
+      "summary": "Стандарт спрощеної технічної англійської для зрозумілих інструкцій і документації.",
+      "tags": ["GitHub", "документація", "технічна англійська"],
+      "source_type": "image",
+      "image_url": "images/github/asd-ste100.png",
+      "status": "ready"
+    },
+    {
+      "id": "github-awesome",
+      "title": "sindresorhus/awesome",
+      "category": "GitHub",
+      "summary": "Великий каталог добірок корисних ресурсів, бібліотек, фреймворків та інструментів.",
+      "tags": ["GitHub", "awesome lists", "ресурси", "інструменти"],
+      "source_type": "image",
+      "image_url": "images/github/awesome.png",
+      "status": "ready"
+    },
+    {
+      "id": "github-build-your-own-x",
+      "title": "build-your-own-x",
+      "category": "GitHub",
+      "summary": "Практичні навчальні проєкти: власний Git, Docker, бази даних, компілятори та операційна система.",
+      "tags": ["GitHub", "навчання", "програмування", "системи"],
+      "source_type": "image",
+      "image_url": "images/github/build-your-own-x.png",
+      "status": "ready"
+    },
+    {
+      "id": "github-public-apis",
+      "title": "public-apis",
+      "category": "GitHub",
+      "summary": "Колекція безкоштовних API для програм, автоматизації та власних проєктів.",
+      "tags": ["GitHub", "API", "програмування", "ресурси"],
+      "source_type": "image",
+      "image_url": "images/github/public-apis.png",
       "status": "ready"
     }
   ]
