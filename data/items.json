@@ -821,6 +821,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-bufd1po8wjy",
+      "title": "Вона більше так не зробить",
+      "category": "Цікаве",
+      "summary": "Короткий гумористичний ролик із невдалою витівкою та неочікуваною реакцією.",
+      "tags": ["гумор", "жарт", "смішне", "цікаве"],
+      "source_type": "youtube",
+      "video_id": "bUfD1Po8wjY",
+      "source_url": "https://youtube.com/shorts/bUfD1Po8wjY?si=ozO8-5JXPmMycYcT",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
