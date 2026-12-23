@@ -651,6 +651,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-fd-lpycqba",
+      "title": "Сингулярність",
+      "category": "Наука",
+      "summary": "Короткий науково-популярний матеріал про сингулярність і межі сучасного розуміння фізики.",
+      "tags": ["сингулярність", "фізика", "космос", "наука"],
+      "source_type": "youtube",
+      "video_id": "fd--lPyCQBA",
+      "source_url": "https://youtube.com/shorts/fd--lPyCQBA?si=TWBt4l0oEwQsVKcV",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
