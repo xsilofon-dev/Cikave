@@ -705,6 +705,19 @@
       "status": "ready"
     },
     {
+      "id": "youtube-wxixxcxlljg",
+      "title": "AI-зв’язка: Qwen, Hermes Agent і приватний пошук",
+      "category": "AI / відеогенерація",
+      "summary": "Приклад зв’язки Qwen, Hermes Agent та приватного пошуку в одному AI-робочому процесі.",
+      "tags": ["AI зв’язки", "Qwen", "Hermes Agent", "приватний пошук", "локальне ШІ"],
+      "source_type": "youtube",
+      "video_id": "WXixxCxlLJg",
+      "source_url": "https://youtube.com/shorts/WXixxCxlLJg?si=7-yJhNmkhf97d6Pj",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
+    },
+    {
       "id": "github-asd-ste100",
       "title": "ASD-STE100",
       "category": "GitHub",
