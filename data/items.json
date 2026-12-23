@@ -860,6 +860,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-hxb-auuo5dq",
+      "title": "Кумедні моменти з котами",
+      "category": "Цікаве",
+      "summary": "Коротка гумористична добірка несподіваних і смішних моментів із котами.",
+      "tags": ["гумор", "коти", "жарт", "цікаве"],
+      "source_type": "youtube",
+      "video_id": "hXb-aUUo5dQ",
+      "source_url": "https://youtube.com/shorts/hXb-aUUo5dQ?si=KfKAWCHH3WmKAknZ",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
