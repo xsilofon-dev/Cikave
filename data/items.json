@@ -847,6 +847,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-7uj7jkdj1e0",
+      "title": "Кумедна витівка близнюків",
+      "category": "Цікаве",
+      "summary": "Короткий гумористичний ролик із кумедною ситуацією за участю близнюків.",
+      "tags": ["гумор", "жарт", "близнюки", "цікаве"],
+      "source_type": "youtube",
+      "video_id": "7Uj7jKDj1e0",
+      "source_url": "https://youtube.com/shorts/7Uj7jKDj1e0?si=lLl_m6xcqj1zXvWI",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
