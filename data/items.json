@@ -990,6 +990,20 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-m3zzcgxybya",
+      "title": "nvdriver — відкритий драйвер NVIDIA на Rust",
+      "category": "GitHub",
+      "summary": "Розбір відкритого Linux-драйвера NVIDIA на Rust, який намагається замінити kernel-частину пропрієтарного драйвера та прибрати окремі програмні обмеження. Проєкт експериментальний і потребує тестової системи.",
+      "tags": ["GitHub", "NVIDIA", "Rust", "Linux", "драйвер", "GPU"],
+      "source_type": "youtube",
+      "video_id": "M3ZzcgxYByA",
+      "source_url": "https://youtube.com/shorts/M3ZzcgxYByA?si=ClpTWXwMktCD7G0o",
+      "external_url": "https://github.com/nvdriver/nvdriver",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
