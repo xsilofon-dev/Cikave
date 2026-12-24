@@ -899,6 +899,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-xkceyj3uvda",
+      "title": "ПК зі смартфона Samsung",
+      "category": "Технології",
+      "summary": "Ідея або демонстрація створення повноцінного ПК на базі смартфона Samsung із використанням його обчислювальних можливостей.",
+      "tags": ["Samsung", "смартфон", "ПК", "технології", "тест"],
+      "source_type": "youtube",
+      "video_id": "XkCEYj3UvdA",
+      "source_url": "https://youtube.com/shorts/XkCEYj3UvdA?si=hogRIoYUaNd-P6pj",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
