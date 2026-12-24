@@ -1008,7 +1008,7 @@
     {
       "id": "youtube-gw-xhhrnleg",
       "title": "SSH-команда, яка змінює .bashrc",
-      "category": "OSINT / безпека",
+      "category": "Навчання",
       "summary": "Короткий розбір небезпечної SSH-команди, яка може змінити .bashrc і вплинути на налаштування оболонки або доступ до системи.",
       "tags": ["SSH", "Linux", "безпека", ".bashrc", "термінал"],
       "source_type": "youtube",
