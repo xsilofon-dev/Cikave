@@ -938,6 +938,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-wy-xdu-fxlg",
+      "title": "Reticulum — універсальна mesh-мережа",
+      "category": "Технології",
+      "summary": "Коротке пояснення Reticulum — мережевого стека для побудови mesh-зв’язку через LoRa, радіо, Wi‑Fi, serial або Internet.",
+      "tags": ["Reticulum", "mesh", "LoRa", "Meshtastic", "зв’язок"],
+      "source_type": "youtube",
+      "video_id": "Wy_Xdu-FXLg",
+      "source_url": "https://youtube.com/shorts/Wy_Xdu-FXLg?si=Cm6WYq1FlYkUnlvn",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
