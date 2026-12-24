@@ -886,6 +886,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-24xpupad-jm",
+      "title": "Керування роєм із 30 дронів голосом",
+      "category": "Робототехніка",
+      "summary": "Демонстрація керування роєм із приблизно 30 дронів за допомогою голосових команд однієї людини.",
+      "tags": ["дрони", "рой дронів", "голосове керування", "робототехніка"],
+      "source_type": "youtube",
+      "video_id": "24XpUPad-jM",
+      "source_url": "https://youtube.com/shorts/24XpUPad-jM?si=fL_6KVC0niHGncZJ",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
