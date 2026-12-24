@@ -1004,6 +1004,19 @@
       "created_at": "2026-12-22",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-gw-xhhrnleg",
+      "title": "SSH-команда, яка змінює .bashrc",
+      "category": "OSINT / безпека",
+      "summary": "Короткий розбір небезпечної SSH-команди, яка може змінити .bashrc і вплинути на налаштування оболонки або доступ до системи.",
+      "tags": ["SSH", "Linux", "безпека", ".bashrc", "термінал"],
+      "source_type": "youtube",
+      "video_id": "GW-xHhRNLeg",
+      "source_url": "https://youtube.com/shorts/GW-xHhRNLeg?si=T_DpILebHRRJA8aT",
+      "created_at": "2026-12-22",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
