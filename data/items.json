@@ -1030,6 +1030,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-ohondr9atm",
+      "title": "ШІ розшифровує мову тварин",
+      "category": "Наука",
+      "summary": "Науково-популярний ролик про використання штучного інтелекту для аналізу та можливого розшифрування сигналів і мови тварин.",
+      "tags": ["ШІ", "наука", "тварини", "мова тварин", "дослідження"],
+      "source_type": "youtube",
+      "video_id": "o_HOndr9AtM",
+      "source_url": "https://youtube.com/shorts/o_HOndr9AtM?si=Dzlw_esrSKQSLhhb",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
