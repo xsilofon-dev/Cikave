@@ -1147,6 +1147,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-txpiit0ysi0",
+      "title": "Звичайний день у Warhammer 40K",
+      "category": "AI / відеогенерація",
+      "summary": "Гумористична AI-генерація у всесвіті Warhammer 40K, що показує фантастичний світ у форматі звичайної повсякденної сцени.",
+      "tags": ["ШІ", "генерація", "відео", "Warhammer 40K", "гумор", "фантастика"],
+      "source_type": "youtube",
+      "video_id": "TXpIIt0YSI0",
+      "source_url": "https://youtube.com/shorts/TXpIIt0YSI0?si=vxhlowuhDFWeW_Pe",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
