@@ -1186,6 +1186,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-21pa6qowjwg",
+      "title": "Технологія для бадмінтону з Китаю",
+      "category": "Технології",
+      "summary": "Демонстрація китайської технологічної розробки для бадмінтону та автоматизації тренувального процесу.",
+      "tags": ["технології", "Китай", "бадмінтон", "спорт", "автоматизація"],
+      "source_type": "youtube",
+      "video_id": "21Pa6QOWJWg",
+      "source_url": "https://youtube.com/shorts/21Pa6QOWJWg?si=PiycGnLYTWwQYyhM",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
