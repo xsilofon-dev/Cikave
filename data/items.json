@@ -1043,6 +1043,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-dq7homus7bq",
+      "title": "Вкладені симуляції",
+      "category": "Наука",
+      "summary": "Науково-популярний матеріал про ідею вкладених симуляцій та питання про те, як можна перевіряти межі нашого сприйняття реальності.",
+      "tags": ["наука", "симуляція", "філософія", "реальність", "ШІ"],
+      "source_type": "youtube",
+      "video_id": "dQ7hOMUS7bQ",
+      "source_url": "https://youtube.com/shorts/dQ7hOMUS7bQ?si=udA1QpUGl6AG2uZ0",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
