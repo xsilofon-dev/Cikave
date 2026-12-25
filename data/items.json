@@ -1056,6 +1056,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-lcadzt47mc",
+      "title": "Futurama у стилі dark fantasy",
+      "category": "AI / відеогенерація",
+      "summary": "Приклад AI-генерації, що переосмислює знайомих персонажів у похмурій фентезійній естетиці.",
+      "tags": ["ШІ", "генерація", "відео", "dark fantasy", "Futurama"],
+      "source_type": "youtube",
+      "video_id": "_lcADzt47mc",
+      "source_url": "https://youtube.com/shorts/_lcADzt47mc?si=XqcGDW3j2HfayjA3",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
