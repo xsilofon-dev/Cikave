@@ -1160,6 +1160,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-ww4vtutco-k",
+      "title": "Музика 90-х — поза конкуренцією",
+      "category": "Музичні інструменти",
+      "summary": "Музичний референс у стилі 90-х із характерним звучанням та атмосферою тієї епохи.",
+      "tags": ["музика", "90-ті", "ретро", "ностальгія", "референс"],
+      "source_type": "youtube",
+      "video_id": "ww4Vt_UtCOk",
+      "source_url": "https://youtube.com/shorts/ww4Vt_UtCOk?si=u72OygOeNKPWiltA",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
