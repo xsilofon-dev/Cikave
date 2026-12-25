@@ -1134,6 +1134,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-dmc2ppigl6y",
+      "title": "Family Guy у стилі dark fantasy",
+      "category": "AI / відеогенерація",
+      "summary": "Приклад AI-генерації, що переосмислює знайомих персонажів Family Guy у похмурій фентезійній естетиці.",
+      "tags": ["ШІ", "генерація", "відео", "dark fantasy", "Family Guy"],
+      "source_type": "youtube",
+      "video_id": "Dmc2pPIgL6Y",
+      "source_url": "https://youtube.com/shorts/Dmc2pPIgL6Y?si=KXakoiyjjGqi4O0O",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
