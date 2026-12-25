@@ -1095,6 +1095,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-l2wh1kl51xe",
+      "title": "Математичні функції, які можна почути",
+      "category": "Музичні інструменти",
+      "summary": "Експериментальна техно-композиція, у якій математичні функції перетворені на звукові хвилі та ритмічну музику.",
+      "tags": ["музика", "техно", "математика", "саунд-дизайн", "експеримент"],
+      "source_type": "youtube",
+      "video_id": "l2wH1Kl51xE",
+      "source_url": "https://youtube.com/shorts/l2wH1Kl51xE?si=3h7UAR48tujNNum0",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
