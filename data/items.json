@@ -1082,6 +1082,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-qvwg4wqupf0",
+      "title": "Від 1-бітної до 64-бітної графіки",
+      "category": "Технології",
+      "summary": "Коротка візуальна демонстрація того, як змінюється графіка зі збільшенням кількості бітів і доступної точності кольору.",
+      "tags": ["технології", "графіка", "біти", "кольори", "3D"],
+      "source_type": "youtube",
+      "video_id": "QvwG4wQUpF0",
+      "source_url": "https://youtube.com/shorts/QvwG4wQUpF0?si=CBGHidFjMnuVoZgO",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
