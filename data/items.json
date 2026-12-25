@@ -1173,6 +1173,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-a4fkt0pegvw",
+      "title": "Тепер ти це не розчуєш",
+      "category": "Музичні інструменти",
+      "summary": "Кумедний музичний фрагмент із неочікуваним звуковим нюансом, який змінює сприйняття композиції.",
+      "tags": ["музика", "звук", "саунд", "гумор", "референс"],
+      "source_type": "youtube",
+      "video_id": "A4fKt0PEgvw",
+      "source_url": "https://youtube.com/shorts/A4fKt0PEgvw?si=nVDoW-nq_X873Y_q",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
