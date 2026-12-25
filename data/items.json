@@ -1108,6 +1108,19 @@
       "created_at": "2026-12-25",
       "language": "uk",
       "status": "ready"
+    },
+    {
+      "id": "youtube-qprpnbcqyhi",
+      "title": "DnB Two-Step секвенсор",
+      "category": "Музичні інструменти",
+      "summary": "Приклад створення DnB-ритму через two-step step sequencer у музичному продакшені.",
+      "tags": ["музика", "DnB", "drum and bass", "секвенсор", "FL Studio", "ритм"],
+      "source_type": "youtube",
+      "video_id": "qPRPnbcqYHI",
+      "source_url": "https://youtube.com/shorts/qPRPnbcqYHI?si=xlkT0khUaAYbQagA",
+      "created_at": "2026-12-25",
+      "language": "uk",
+      "status": "ready"
     }
   ]
 }
